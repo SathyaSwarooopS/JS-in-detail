@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ACP</title>
+    </head>
+    <body>
+
+        <h2>Division Calculator</h2>
+
+        <button onclick="calculate()">Calculate</button>
+        
+        <p id="output"></p>
+        <script>
+            try {
+                let x = 10;
+                let y = 0;
+
+                if (y === 0) {
+                    throw new Error("Division by zero is not allowed.");
+                }
+                    
+                
+                let result = x / y;
+
+                document.getElementById("output").innerHTML = "Result: " + result;
+            }
+                
+            
+            catch (error) {
+                document.getElementById("output").innerHTML = "Error: " + error.message;
+            }
+            finally {
+                document.getElementById("output").innerHTML += " <br>Program finished.";
+            }
+        </script>
+    </body>
+</html>
